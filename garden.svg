@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300">
+<defs>
+<g id="flower">
+<path d="M0 0Q-6 28 2 50" stroke="#a5ad63" fill="none" stroke-width="3"/>
+<path d="M-2 38Q-25 39 -24 17Q-8 17 -2 38M-3 28Q17 26 18 10Q2 11 -3 28" fill="#bdc67c"/>
+<path d="M-6 -6C-13 -27 13 -27 6 -6C23 -18 28 6 9 5C26 19 0 26 0 9C-5 27 -24 16 -10 4C-28 7 -23 -17 -6 -6" fill="#fffdf2"/><circle r="6" fill="#f6bc59"/>
+</g>
+<path id="spark" d="M0 -12Q2 -2 9 0Q2 2 0 12Q-2 2 -9 0Q-2 -2 0 -12" fill="#f3b255"/>
+<path id="love" d="M0 11C-35 -7 -8 -24 0 -10C11 -24 29 -7 0 11" fill="#ffa68c"/>
+</defs>
+<path fill="#fffdf6" opacity=".8" d="M49 90q-5 -24 23 -20q17 -50 56 -11q37 -5 34 31ZM437 66q-3 -19 21 -19q22 -45 55 -10q31 -9 40 12q22 -2 23 17Z"/>
+<path fill="#efe4b5" d="M0 300Q115 172 332 249Q501 165 600 185V300Z"/>
+<path fill="#d5d99a" d="M58 300Q190 162 440 275Q518 216 600 221V300Z"/>
+<path fill="#ede9bf" d="M0 300Q209 241 340 250Q506 238 600 300Z"/>
+<use href="#flower" transform="translate(123 241) rotate(-22) scale(.85)"/><use href="#flower" transform="translate(87 266) scale(.55)"/><use href="#flower" transform="translate(485 231) rotate(13)"/><use href="#flower" transform="translate(530 251) rotate(27) scale(.7)"/>
+<use href="#spark" x="180" y="53"/><use href="#spark" x="96" y="164"/><use href="#spark" x="490" y="138"/><use href="#spark" x="448" y="190"/>
+<use href="#love" transform="translate(427 89) rotate(17) scale(1.15)"/><use href="#love" transform="translate(161 126) rotate(-18) scale(.68)"/>
+</svg>
